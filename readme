@@ -1,0 +1,20 @@
+# Handwritten OCR using TrOCR
+
+This project performs handwritten text recognition using Microsoft's TrOCR model.
+The system processes scanned handwritten documents and converts them into editable text.
+
+## Features
+- Handwritten OCR using TrOCR
+- GPU acceleration
+- Strip-based text extraction
+- Web interface using Gradio
+
+## Demo
+Upload an image and receive editable text output.
+
+## Tech Stack
+- PyTorch
+- Transformers
+- TrOCR
+- Gradio
+- OpenCV
