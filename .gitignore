@@ -13,3 +13,4 @@ generate_notebook.py
 OCR_updated.ipynb
 jupyter.log
 jupyter2.log
+.gradio/
