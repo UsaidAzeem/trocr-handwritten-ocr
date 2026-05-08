@@ -1,6 +1,11 @@
-torch
-transformers
-opencv-python
-pillow
 gradio
+opencv-python-headless
+torch
+torchvision
 numpy
+pillow
+python-docx
+transformers
+timm
+jupyter
+ipywidgets

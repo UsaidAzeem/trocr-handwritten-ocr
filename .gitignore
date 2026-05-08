@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.log
+nul
+user_prefs.json
+*.docx
+delivered.zip
+jupyter_output.log
+create_notebook.py
+generate_clean_notebook.py
+generate_notebook.py
+OCR_updated.ipynb
+jupyter.log
+jupyter2.log
